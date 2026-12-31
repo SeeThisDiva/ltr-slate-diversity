@@ -1,0 +1,94 @@
+{
+  "phase": 1,
+  "seed": 42,
+  "timestamp_utc": "2026-12-30T16:43:43.945132+00:00",
+  "peak_ram_gb": 1.0825,
+  "max_ram_gb": 6.0,
+  "ram_within_cap": true,
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "python_version": "3.13.5",
+    "cpu_physical_cores": 10,
+    "cpu_logical_cores": 16,
+    "total_ram_gb": 15.781,
+    "available_ram_gb_at_report": 4.279,
+    "packages": {
+      "numpy": "2.6.0",
+      "scipy": "1.18.1",
+      "polars": "2.2.0",
+      "pyarrow": "26.0.1",
+      "sklearn": "1.10.0",
+      "lightgbm": "4.7.0",
+      "rank_bm25": "installed",
+      "psutil": "7.2.2",
+      "streamlit": "1.69.0",
+      "plotly": "7.3.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "zero_query_leakage": true,
+  "sklearn_ndcg_verification": {
+    "n_queries_checked": 100,
+    "max_abs_error_linear": 1.6653345369377348e-16,
+    "max_abs_error_exponential": 1.1102230246251565e-16,
+    "tolerance": 1e-06
+  },
+  "splits": {
+    "train": {
+      "n_docs": 723412,
+      "n_queries": 6000,
+      "n_features": 136,
+      "zero_relevant_queries": 182,
+      "label_distribution": {
+        "0": 377957,
+        "1": 232569,
+        "2": 95082,
+        "3": 12658,
+        "4": 5146
+      },
+      "docs_per_query_min": 1,
+      "docs_per_query_median": 110.0,
+      "docs_per_query_max": 809,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    "validation": {
+      "n_docs": 235259,
+      "n_queries": 2000,
+      "n_features": 136,
+      "zero_relevant_queries": 61,
+      "label_distribution": {
+        "0": 121522,
+        "1": 75815,
+        "2": 31910,
+        "3": 4209,
+        "4": 1803
+      },
+      "docs_per_query_min": 1,
+      "docs_per_query_median": 108.5,
+      "docs_per_query_max": 908,
+      "nan_count": 0,
+      "inf_count": 0
+    },
+    "test": {
+      "n_docs": 241521,
+      "n_queries": 2000,
+      "n_features": 136,
+      "zero_relevant_queries": 72,
+      "label_distribution": {
+        "0": 124784,
+        "1": 77896,
+        "2": 32459,
+        "3": 4450,
+        "4": 1932
+      },
+      "docs_per_query_min": 1,
+      "docs_per_query_median": 109.0,
+      "docs_per_query_max": 514,
+      "nan_count": 0,
+      "inf_count": 0
+    }
+  }
+}
